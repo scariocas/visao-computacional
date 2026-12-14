@@ -1,2 +1,2 @@
-# visao computacional
+# Visão Computacional
 
